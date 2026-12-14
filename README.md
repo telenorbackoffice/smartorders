@@ -41,6 +41,7 @@
 - A store can submit again only after 15 seconds.
 
 ## Notes
+- The top of the page shows Total order value, Total available budget and Budget left after orders for All stores, Manager stores and Non-manager stores.
 - Anyone can open the site and enter orders. Only the signed-in admin can update the IASR file, edit budgets, clear orders, import codes and download Excel.
 - The server checks the admin password for IASR and budget updates.
 - If you only drag-and-drop `public/index.html`, the page opens but the shared storage and email function are missing.
