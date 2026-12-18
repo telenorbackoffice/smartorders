@@ -1,6 +1,10 @@
 {
-  "name": "store-schedule-portal",
+  "name": "store-order-portal",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
-  "dependencies": { "@netlify/blobs": "^8.1.0" }
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "nodemailer": "^6.9.16"
+  }
 }
